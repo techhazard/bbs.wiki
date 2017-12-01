@@ -1,26 +1,21 @@
-# BBS v2
-
-<!-- vim-markdown-toc GFM -->
-
-* [Ideeën](#ideeën)
-  * [Gebruikers](#gebruikers)
-    * [Munnies](#munnies)
-    * [Aankopen](#aankopen)
-    * [Aanmelden](#aanmelden)
-  * [Barpersoneel](#barpersoneel)
-    * [Voorraad](#voorraad)
-    * [Administratie](#administratie)
-
-<!-- vim-markdown-toc -->
-
-Verbeteringen barsysteem voor MHS
-
 # Ideeën
 
 Dit zijn verschillende ideeën voor het verbeteren van het barsysteem.  
 Sommige ideeën zijn een goede verbetering, anderen zijn echt toekomstmuziek
 en meer nice-to-haves.
 Deze ideeën staan nu nog door elkaar.
+
+<!-- vim-markdown-toc GFM -->
+
+* [Gebruikers](#gebruikers)
+  * [Munnies](#munnies)
+  * [Aankopen](#aankopen)
+  * [Aanmelden](#aanmelden)
+* [Barpersoneel](#barpersoneel)
+  * [Voorraad](#voorraad)
+  * [Administratie](#administratie)
+
+<!-- vim-markdown-toc -->
 
 
 ## Gebruikers
