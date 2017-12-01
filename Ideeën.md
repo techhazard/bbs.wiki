@@ -40,6 +40,11 @@ Deze ideeën staan nu nog door elkaar.
     * [Notities voor barpersoneel](#notities-voor-barpersoneel)
     * [Mailadressen opvragen](#mailadressen-opvragen)
     * [Data exporteren](#data-exporteren)
+* [Minimumeisen 1.0](#minimumeisen-10)
+  * [Minimumeisen voor aanmelden](#minimumeisen-voor-aanmelden)
+  * [Minimumeisen voor aankopen](#minimumeisen-voor-aankopen)
+  * [Minimumeisen voor voorraad](#minimumeisen-voor-voorraad)
+  * [Minimumeisen voor administratie](#minimumeisen-voor-administratie)
 
 <!-- vim-markdown-toc -->
 
@@ -177,3 +182,30 @@ Misschien zelfs een interne mailfuncie met templating.
 Voor o.a. kascontrole, maar misschien ook dat een gebruiker een lijst kan opvragen van zijn/haar transacties.
 (zie ook [Mailadressen opvragen](#mailadressen-opvragen) hierboven)
 
+
+## Minimumeisen 1.0
+Dit zijn de eisen waar `1.0` aan moet voldoen
+
+### Minimumeisen voor aanmelden
+- Gebruikers moeten kunnen inloggen met gebruikersnaam en wachtwoord. 
+  Bij voorkeur gebruiker uit een lijst kiezen
+- Admin kan wachtwoord wijzigen
+- Saldo is zichtbaar wanneer ingelogd
+
+### Minimumeisen voor aankopen
+- Product kunnen kiezen uit lijst
+- Productprijs zien
+- aantal producten zien
+- subtotaal
+- totaal
+- aankoop wordt gelogd
+
+### Minimumeisen voor voorraad
+Voorraad bijhouden is naar alle waarschijnlijkheid geen minimumeis
+
+### Minimumeisen voor administratie
+- Saldi bijwerken
+- Gebruikers aanmaken/verwijderen/wachtwoord wijzigen
+- Algemeen log zichtbaar: exporteren kan nog handmatig vanuit de DB, specifiek transactie/aankooplog 
+  kan later gemaakt worden
+ 
